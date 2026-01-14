@@ -1,6 +1,6 @@
 import './App.css'
 
-
+//subir
 const App =()  => {
   const course = 'Frameworks para desarrollo web'
   const part1 = 'fundamentals of react'
